@@ -1,0 +1,27 @@
+[package]
+name = "excel-learning-agent"
+version = "0.1.0"
+description = "Local-first Windows desktop application for reading and analyzing Excel workbooks."
+edition = "2021"
+
+[lib]
+name = "excel_learning_agent_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+tauri = { version = "2", features = [] }
+tauri-plugin-dialog = "2"
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+calamine = { version = "0.26", features = ["dates"] }
+# calamine 0.26.1 breaks against zip >= 2.3 (ZipFile gained a generic parameter).
+zip = "=2.2.2"
+chrono = "0.4"
+thiserror = "2"
+
+[dev-dependencies]
+rust_xlsxwriter = "0.80"
+tempfile = "3"
