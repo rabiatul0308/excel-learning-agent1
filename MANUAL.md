@@ -3,7 +3,7 @@
 Dokumen ini menjelaskan cara memasang, mengonfigurasi, menggunakan **Formula Builder lintas-sheet**, serta mengatasi kendala umum pada **Excel Learning Agent**.
 
 ---
-
+ 
 ## 1. Pengenalan & Prinsip Kerja
 
 **Excel Learning Agent** adalah aplikasi desktop Windows berbasis **Tauri 2**, **Rust**, **TypeScript**, dan **Calamine** yang dirancang dengan tiga prinsip utama:
